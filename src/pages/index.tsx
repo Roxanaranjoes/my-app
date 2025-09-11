@@ -12,6 +12,31 @@ const geistMono = Geist_Mono({
 });
 
 export default function Home() {
+    function fizzBuzz(): void {
+  // Recorremos los números del 1 al 50 usando un ciclo for
+  for (let i = 1; i <= 50; i++) {
+    // Verificamos si el número es divisible por 3 y 5
+    if (i % 3 === 0 && i % 5 === 0) {
+      console.log("FizzBuzz"); // Si es divisible por ambos, imprimimos "FizzBuzz"
+    }
+    // Verificamos si el número es divisible solo por 3
+    else if (i % 3 === 0) {
+      console.log("Fizz"); // Si es divisible solo por 3, imprimimos "Fizz"
+    }
+    // Verificamos si el número es divisible solo por 5
+    else if (i % 5 === 0) {
+      console.log("Buzz"); // Si es divisible solo por 5, imprimimos "Buzz"
+    }
+    // Si no se cumple ninguna condición anterior
+    else {
+      console.log(i); // Imprimimos el número tal cual
+    }
+  }
+}
+
+// Llamamos a la función para ejecutar el FizzBuzz
+fizzBuzz();
+
   return (
     <div
       className={`${geistSans.className} ${geistMono.className} font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20`}
